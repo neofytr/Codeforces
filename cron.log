@@ -30988,3 +30988,6 @@ branch 'main' set up to track 'origin/main'.
 To https://github.com/neofytr/Codeforces.git
    08d52be7..2e511d24  main -> main
 branch 'main' set up to track 'origin/main'.
+[main 04a35d0b] CF grind
+ 1 file changed, 5 insertions(+)
+fatal: unable to access 'https://github.com/neofytr/Codeforces.git/': Could not resolve host: github.com
