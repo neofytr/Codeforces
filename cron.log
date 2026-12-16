@@ -31062,3 +31062,8 @@ branch 'main' set up to track 'origin/main'.
 [main c843bf69] Worked on Codeforces problems
  1 file changed, 5 insertions(+)
 fatal: unable to access 'https://github.com/neofytr/Codeforces.git/': Could not resolve host: github.com
+[main 07f239bb] Solved problem
+ 1 file changed, 3 insertions(+)
+To https://github.com/neofytr/Codeforces.git
+   661d00f6..07f239bb  main -> main
+branch 'main' set up to track 'origin/main'.
