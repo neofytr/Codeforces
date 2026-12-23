@@ -31338,3 +31338,6 @@ branch 'main' set up to track 'origin/main'.
 To https://github.com/neofytr/Codeforces.git
    0d2fd6c6..cdcc2423  main -> main
 branch 'main' set up to track 'origin/main'.
+[main 19977621] Solved some problems
+ 1 file changed, 5 insertions(+)
+fatal: unable to access 'https://github.com/neofytr/Codeforces.git/': Could not resolve host: github.com
